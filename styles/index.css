@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.clr {
+    clear: both;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+}
+
+/* ================= */
+/* ================= */
+
+
+
+.header {
+    background-color: rgb(16, 117, 88);
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    margin-bottom: 30px;
+
+
+}
+
+.h1 {
+    color: rgb(255, 255, 255);
+    float: left;
+    margin-top: 15px;
+    margin-left: 10px;
+
+}
+
+.header-img img {
+    width: 5%;
+    float: left;
+}
+
+.about {
+    text-align: end;
+    padding-right: 15px;
+
+
+}
+
+.links {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    bottom: 37px;
+
+}
+
+.product {
+    background-color: rgba(16, 117, 89, 0.211);
+    width: 100%;
+}
+
+.p-details {
+    width: 80%;
+    position: relative;
+    left: 50px;
+    font-size: 25px;
+
+}
+
+.product-img img {
+    width: 40%;
+    margin-left: 60px;
+    float: left;
+    border-radius: 20px;
+    transition: all 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.1);
+    filter: brightness(80%);
+    cursor: pointer;
+}
+
+.price {
+    font-weight: bold;
+    padding-right: 15px;
+    float: left;
+
+
+}
+
+b {
+    font-size: 50px;
+    color: rgb(16, 117, 88);
+}
+
+button {
+    background-color: rgb(16, 117, 88);
+    color: white;
+    font-size: 15px;
+    width: 500px;
+    height: 50px;
+    margin: 2px;
+    border: transparent dashed 1px;
+    border-radius: 25px;
+}
+
+.head {
+    background-color: rgba(16, 117, 89, 0.211);
+    text-align: center;
+    font-size: 25px;
+}
+
+.explore {
+    background-color: rgba(16, 117, 88, 0.068);
+    ;
+}
+
+.cards {
+
+    width: 100%;
+    padding-inline: 15px;
+    margin-top: 30px;
+
+}
+
+
+.inner {
+    width: 30%;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 15px;
+    float: left;
+    border: solid 2px black;
+}
+
+.card-img img {
+    width: 10%;
+}
+
+.review {
+    background-color: rgba(16, 117, 88, 0.068);;
+}
+
+.head2 {
+   background-color: rgba(16, 117, 89, 0.211);
+    text-align: center;
+    font-size: 25px;
+}
+
+.rating {
+
+     width: 100%;
+    padding-inline: 15px;
+    margin-top: 30px;
+}
+
+.rating-inner {
+    margin-top: 15px;
+    width: 30%;
+    text-align: center;
+    border: solid rgba(0, 0, 0, 0.451) 2px;
+    border-radius: 20px;
+    float: left;
+}
+.rating-inner h1{
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.stars{
+    float: left;
+}
+.stars img{
+width: 7%;
+}
+
+.comments{
+width: 60%;
+border: solid rgba(0, 0, 0, 0.451) 2px;
+    border-radius: 20px;
+    margin-left: 35%;
+    
+}
+.sara-img img{
+    width: 5%;
+    border-radius: 50%;
+    float: left;
+}
+.stars2 img{
+width: 2%;
+padding-bottom: 15px;
+padding-top: 5px;
+}
